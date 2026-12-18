@@ -1,0 +1,229 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Step2_Results.sas: formats and regression models, run on a small simulated stand-in
+5             for the compliance data (same variable names and codings as ac.compliance). */
+6          libname ac '.';
+NOTE: Libref AC was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_49454745c9b84690a18142e21d900ba7
+7
+8          proc format;
+9          value hp_typef 1='Physician/Medical Doctor/Osteopathic Physician' 2='Nurse practitioner/Physician assistant' 3='Other healthcare professional' 4='Other' 5='Nurse Practitioner and Life Scan' 6='Life Scan';
+10         value hp_servicef 1='HCF (paid contract)' 2='HCP (paid contract)' 3='HCF (volunteer basis)' 4='HCP (volunteer basis)' 5='Others' 6='Life Scan' 7='City Clinic' 8='Medical director in charge of annual screening initiative'
+11         9='HCF and HCP (both paid contracts)' 10='HCF (volunteer) and HCP (paid contract)';
+12         value payf 1='The fire department' 2='The firefigher union' 3='The union and fire department combination' 4='Private health insurance' 5='Others' 6='City' 7='County' 8='Municipality' 9='Fire Department and City';
+13         value concernf 1='Not at all concerned' 2='Slightly concerned' 3='Somewhat concerned' 4='Moderately concerned' 5='Extremely concerned';
+14         value makeupf 1='All career' 2='All volunteer/unpaid' 3='Mixed career and volunteer/unpaid' 4='Paid on call';
+15         value genderf 1='Male' 2='Female' 3='Other' 4='I prefer not to say';
+16         value activestatusf 1='Active firefighter' 2='Retired firefighter' 3='Deferred retirement option plan (DROP) firefigher';
+17         value ff_currentf 1='Career (paid) firefighter' 2='Career (unpaid) volunteer firefighter' 3='Other' 4='Retired';
+18         value assignmentf 1='Chief (in charge of dept)' 2='Deputy Chief' 3='Assistant Chief' 4='Battalion, Division, or District Chief'
+19         5='Lieutenant' 6='Captain' 7='Special Operations Captain' 8='EMS Captain' 9='Administrative' 10='Firefighter' 11='Driver Operator' 12='Firefighter Paramedic'
+20         13='Firefigher EMT' 14='Health & Safety Officer' 15='Fire Investigator' 16='Fire Trainer/Instructor' 17='Wildland/Wildland Urban Interface' 18='Other' 19='Retired';
+21         value discussriskf 1='Never' 2='Every year' 3='Every 2-3 years' 4='Greater than 3 years';
+22         value regiontypef 1='Rural' 2='Urban' 3='Suburban' 4='Mixed';
+23         value dept_sizef 1='Small' 2='Medium' 3='Large';
+24         value comply_ynf 0='No' 1='Yes';
+25         value medical_v2f 0='Never' 1='Every year or longer';
+26         value hptype_v2f 0='Life Scan' 1='Physician/Other Healthcare Professional';
+27         value hptype_v3f 0='Life Scan' 1='Other Healthcare Professional' 2='Physician/Medical Doctor';
+28         value healthed_binaryf 0='Never' 1='Rarely to Frequently';
+29         value physical_binaryf 0='Never' 1='Between Every 1-4 Years';
+30         value occu_rolef 1='Chief' 2='Lieutenant' 3='Captain' 4='Paramedic/Emergency Medical Technician' 5='Health & Safety Officer' 6='Other';
+31         value havehp2f 0='No' 1='Yes';
+32         value adhere_levelf 0='Low' 1='Medium' 2='High';
+33         run;
+NOTE: Format HP_TYPEF has been output.
+NOTE: Format HP_SERVICEF has been output.
+NOTE: Format PAYF has been output.
+NOTE: Format CONCERNF has been output.
+NOTE: Format MAKEUPF has been output.
+NOTE: Format GENDERF has been output.
+NOTE: Format ACTIVESTATUSF has been output.
+NOTE: Format FF_CURRENTF has been output.
+NOTE: Format ASSIGNMENTF has been output.
+NOTE: Format DISCUSSRISKF has been output.
+NOTE: Format REGIONTYPEF has been output.
+NOTE: Format DEPT_SIZEF has been output.
+NOTE: Format COMPLY_YNF has been output.
+NOTE: Format MEDICAL_V2F has been output.
+NOTE: Format HPTYPE_V2F has been output.
+NOTE: Format HPTYPE_V3F has been output.
+NOTE: Format HEALTHED_BINARYF has been output.
+NOTE: Format PHYSICAL_BINARYF has been output.
+NOTE: Format OCCU_ROLEF has been output.
+NOTE: Format HAVEHP2F has been output.
+NOTE: Format ADHERE_LEVELF has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+34
+35         data ac.compliance;
+36         	input hfc_count havehp2 medical_v2 hptype_v3 fittool $ dept_size compliance compliance_binary adhere_level;
+37         	hptype_v2 = (hptype_v3 > 0);
+38         	format hptype_v2 hptype_v2f. havehp2 havehp2f. medical_v2 medical_v2f. hptype_v3 hptype_v3f. dept_size dept_sizef.
+39         	compliance_binary comply_ynf. adhere_level adhere_levelf.;
+40         	datalines;
+101        ;
+102        run;
+
+NOTE: The data set AC.COMPLIANCE has 60 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+103
+104        /* BINARY LOGISTIC REGRESSION - UVA & MVA */
+105
+106        /* Significant Variables from Univariate Analysis */
+107
+108        	title 'FastC - UVA Logistic Regression Results for Health & Fitness Coordinator Count';
+109        	proc logistic data=ac.compliance; model compliance_binary(event='Yes') = hfc_count; run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+110        	title 'FastC - UVA Logistic Regression Results for Presence of Healthcare Provider in Fire Department';
+111        	proc logistic data=ac.compliance; class havehp2(ref='No') / param=ref; model compliance_binary(event='Yes') = havehp2; run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+112        	title 'FastC - UVA Logistic Regression Results for Medical Exam Frequency';
+113        	proc logistic data=ac.compliance; class medical_v2(ref='Never') / param=ref; model compliance_binary(event='Yes') = medical_v2; run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+114        	title 'FastC - UVA Logistic Regression Results for Healthcare Provider Type (2 categories)';
+115        	proc logistic data=ac.compliance; class hptype_v2(ref='Life Scan') / param=ref; model compliance_binary(event='Yes') = hptype_v2; run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+116        	title 'FastC - UVA Logistic Regression Results for Healthcare Provider Type (3 categories)';
+117        	proc logistic data=ac.compliance; class hptype_v3(ref='Life Scan') / param=ref; model compliance_binary(event='Yes') = hptype_v3; run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+118        	title 'FastC - UVA Logistic Regression Results for Presence of Self-Assessment Fitness Tool';
+119        	proc logistic data=ac.compliance; class fittool(ref='No') / param=ref; model compliance_binary(event='Yes') = fittool; run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+120        	title 'FastC - UVA Logistic Regression Results for Department Size';
+121        	proc logistic data=ac.compliance; class dept_size(ref='Small') / param=ref; model compliance_binary(event='Yes') = dept_size; run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+122
+123        /* Final Multivariate Model (Binary Logistic Regression) */
+124
+125        	title 'FastC - MVA Logistic Regression Results for Significant Variables (from UVA)';
+126        	proc logistic data=ac.compliance;
+127        	class havehp2(ref='No') medical_v2(ref='Never') hptype_v3(ref='Life Scan') fittool(ref='No') dept_size(ref='Small') / param=ref;
+128        	model compliance_binary(event='Yes') = hfc_count havehp2 medical_v2 hptype_v3 fittool dept_size / firth maxiter=10000;
+129        	run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+130
+131        /* MULTINOMIAL LOGISTIC REGRESSION - MVA */
+132
+133        	proc logistic data=ac.compliance desc order=internal;
+134        	class havehp2(ref='No') medical_v2(ref='Never') hptype_v3(ref='Life Scan') fittool(ref='No') dept_size(ref='Small') / param=ref;
+135        	model adhere_level = hfc_count havehp2 medical_v2 hptype_v3 fittool dept_size / link=glogit;
+136        	run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+137
+138        /* ORDINAL LOGISTIC REGRESSION - UVA & MVA */
+139
+140        	title 'FastC - UVA Ordinal Logistic Regression Results for Health & Fitness Coordinator Count';
+141        	proc logistic data=ac.compliance desc; model compliance = hfc_count; run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+142        	title 'FastC - UVA Ordinal Logistic Regression Results for Presence of Healthcare Provider in Fire Department';
+143        	proc logistic data=ac.compliance desc; class havehp2(ref='No') / param=ref; model compliance = havehp2; run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+144        	title 'FastC - UVA Ordinal Logistic Regression Results for Medical Exam Frequency';
+145        	proc logistic data=ac.compliance desc; class medical_v2(ref='Never') / param=ref; model compliance = medical_v2; run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+146        	title 'FastC - UVA Ordinal Logistic Regression Results for Healthcare Provider Type (3 categories)';
+147        	proc logistic data=ac.compliance desc; class hptype_v3(ref='Life Scan') / param=ref; model compliance = hptype_v3; run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+148        	title 'FastC - UVA Ordinal Logistic Regression Results for Presence of Self-Assessment Fitness Tool';
+149        	proc logistic data=ac.compliance desc; class fittool(ref='No') / param=ref; model compliance = fittool; run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+150        	title 'FastC - UVA Ordinal Logistic Regression Results for Department Size';
+151        	proc logistic data=ac.compliance desc; class dept_size(ref='Small') / param=ref; model compliance = dept_size; run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+152
+153        	title 'FastC - MVA Ordinal Logistic Regression Results for Significant Variables (from UVA)';
+154        	proc logistic data=ac.compliance desc;
+155        	class havehp2(ref='No') medical_v2(ref='Never') hptype_v3(ref='Life Scan') fittool(ref='No') dept_size(ref='Small') / param=ref;
+156        	model compliance= hfc_count havehp2 medical_v2 hptype_v3 fittool dept_size / link=cumlogit;
+157        	run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+158
+159        /* LINEAR REGRESSION VIA PROC GLM */
+160
+161        	title 'FastC - Linear Regression Results for Significant Variables (from UVA)';
+162        	proc glm data=ac.compliance order=data;
+163        	class havehp2 medical_v2 hptype_v3 fittool dept_size;
+164        	model compliance = hfc_count havehp2 medical_v2 hptype_v3 fittool dept_size / solution;
+165        	run;
+166
+167
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+

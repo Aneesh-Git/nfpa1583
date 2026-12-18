@@ -1,0 +1,1509 @@
+                     FastC - UVA Logistic Regression Results for Health & Fitness Coordinator Count                    1
+                                                                                   07:10 Friday, December 18, 2026
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                   AC.COMPLIANCE    
+                                      Response Variable          compliance_binary
+                                      Number of Response Levels  2                
+                                      Model                      binary logit     
+                                      Optimization Technique     Fisher's scoring 
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                   Response Profile                 
+                                    Probability modeled is compliance_binary='Yes'  
+
+                                   Ordered Value  compliance_binary  Total Frequency
+                                   -------------  -----------------  ---------------
+                                               1  No                              33
+                                               2  Yes                             27
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                84.577                    73.148
+                                  SC                 86.671                    77.336
+                                  -2 Log L           82.577                    69.148
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     13.4290         1      0.0002
+                                   Score                12.5949         1      0.0004
+                                   Wald                 10.6643         1      0.0011
+
+                                        Analysis of Maximum Likelihood Estimates                 
+
+                       Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                       ---------  --------  --------  --------------  ---------------  ----------
+                       Intercept         1   -1.5432          0.5019           9.4555      0.0021
+                       hfc_count         1    1.0034          0.3073          10.6643      0.0011
+
+                                                 Odds Ratio Estimates                 
+
+                                                            95% Wald Confidence Limits
+                                 Effect     Point Estimate                            
+                                 ---------  --------------  ------------  ------------
+                                 hfc_count           2.728         1.494         4.981
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      63.3  Somers' D     0.481
+                             Percent Discordant      15.2  Gamma         0.614
+                             Percent Tied            21.5  Tau-a         0.242
+                             Pairs                    891  c             0.741
+
+             FastC - UVA Logistic Regression Results for Presence of Healthcare Provider in Fire Department            2
+                                                                                   07:10 Friday, December 18, 2026
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                   AC.COMPLIANCE    
+                                      Response Variable          compliance_binary
+                                      Number of Response Levels  2                
+                                      Model                      binary logit     
+                                      Optimization Technique     Fisher's scoring 
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                   Response Profile                 
+                                    Probability modeled is compliance_binary='Yes'  
+
+                                   Ordered Value  compliance_binary  Total Frequency
+                                   -------------  -----------------  ---------------
+                                               1  No                              33
+                                               2  Yes                             27
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          havehp2   No                       0
+                                                    Yes                      1
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                84.577                    78.523
+                                  SC                 86.671                    82.711
+                                  -2 Log L           82.577                    74.523
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      8.0540         1      0.0045
+                                   Score                 7.8896         1      0.0050
+                                   Wald                  7.5089         1      0.0061
+
+                                              Type 3 Analysis of Effects           
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    havehp2          1           7.5089      0.0061
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept                   1   -0.9383          0.3932           5.6948      0.0170
+                  havehp2    Yes              1    1.5261          0.5569           7.5089      0.0061
+
+                                                 Odds Ratio Estimates                     
+
+                                                                95% Wald Confidence Limits
+                             Effect             Point Estimate                            
+                             -----------------  --------------  ------------  ------------
+                             havehp2 Yes vs No           4.600         1.544        13.702
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      46.5  Somers' D     0.364
+                             Percent Discordant      10.1  Gamma         0.643
+                             Percent Tied            43.4  Tau-a         0.183
+                             Pairs                    891  c             0.682
+
+                           FastC - UVA Logistic Regression Results for Medical Exam Frequency                          3
+                                                                                   07:10 Friday, December 18, 2026
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                   AC.COMPLIANCE    
+                                      Response Variable          compliance_binary
+                                      Number of Response Levels  2                
+                                      Model                      binary logit     
+                                      Optimization Technique     Fisher's scoring 
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                   Response Profile                 
+                                    Probability modeled is compliance_binary='Yes'  
+
+                                   Ordered Value  compliance_binary  Total Frequency
+                                   -------------  -----------------  ---------------
+                                               1  No                              33
+                                               2  Yes                             27
+
+                                                Class Level Information              
+
+                                                                     Design Variables
+                                   Class       Value                                 
+                                   ----------  --------------------  ----------------
+                                   medical_v2  Every year or longer                 1
+                                               Never                                0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                84.577                    85.970
+                                  SC                 86.671                    90.158
+                                  -2 Log L           82.577                    81.970
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      0.6071         1      0.4359
+                                   Score                 0.6061         1      0.4363
+                                   Wald                  0.6039         1      0.4371
+
+                                              Type 3 Analysis of Effects            
+
+                                   Effect            DF  Wald Chi-Square  Pr > ChiSq
+                                   ----------  --------  ---------------  ----------
+                                   medical_v2         1           0.6039      0.4371
+
+                                       Analysis of Maximum Likelihood Estimates                             
+
+           Parameter                               DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+           ----------  --------------------  --------  --------  --------------  ---------------  ----------
+           Intercept                                1   -0.4055          0.3727           1.1837      0.2766
+           medical_v2  Every year or longer         1    0.4055          0.5217           0.6039      0.4371
+
+                                                  Odds Ratio Estimates                                
+
+                                                                            95% Wald Confidence Limits
+                  Effect                                    Point Estimate                            
+                  ----------------------------------------  --------------  ------------  ------------
+                  medical_v2 Every year or longer vs Never           1.500         0.539         4.171
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      30.3  Somers' D     0.101
+                             Percent Discordant      20.2  Gamma         0.200
+                             Percent Tied            49.5  Tau-a         0.051
+                             Pairs                    891  c             0.551
+
+                  FastC - UVA Logistic Regression Results for Healthcare Provider Type (2 categories)                  4
+                                                                                   07:10 Friday, December 18, 2026
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                   AC.COMPLIANCE    
+                                      Response Variable          compliance_binary
+                                      Number of Response Levels  2                
+                                      Model                      binary logit     
+                                      Optimization Technique     Fisher's scoring 
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                   Response Profile                 
+                                    Probability modeled is compliance_binary='Yes'  
+
+                                   Ordered Value  compliance_binary  Total Frequency
+                                   -------------  -----------------  ---------------
+                                               1  No                              33
+                                               2  Yes                             27
+
+                                                Class Level Information                       
+
+                                                                              Design Variables
+                          Class      Value                                                    
+                          ---------  ---------------------------------------  ----------------
+                          hptype_v2  Life Scan                                               0
+                                     Physician/Other Healthcare Professional                 1
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                84.577                    86.487
+                                  SC                 86.671                    90.676
+                                  -2 Log L           82.577                    82.487
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      0.0894         1      0.7649
+                                   Score                 0.0895         1      0.7648
+                                   Wald                  0.0895         1      0.7648
+
+                                               Type 3 Analysis of Effects           
+
+                                    Effect           DF  Wald Chi-Square  Pr > ChiSq
+                                    ---------  --------  ---------------  ----------
+                                    hptype_v2         1           0.0895      0.7648
+
+                                       Analysis of Maximum Likelihood Estimates                                      
+
+  Parameter                                                 DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+  ---------  ---------------------------------------  --------  --------  --------------  ---------------  ----------
+  Intercept                                                  1   -0.0953          0.4369           0.0476      0.8273
+  hptype_v2  Physician/Other Healthcare Professional         1   -0.1625          0.5433           0.0895      0.7648
+
+                                                  Odds Ratio Estimates                                           
+
+                                                                                       95% Wald Confidence Limits
+       Effect                                                          Point Estimate                            
+       --------------------------------------------------------------  --------------  ------------  ------------
+       hptype_v2 Physician/Other Healthcare Professional vs Life Scan           0.850         0.293         2.465
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      24.7  Somers' D     0.037
+                             Percent Discordant      21.0  Gamma         0.081
+                             Percent Tied            54.3  Tau-a         0.019
+                             Pairs                    891  c             0.519
+
+                  FastC - UVA Logistic Regression Results for Healthcare Provider Type (3 categories)                  5
+                                                                                   07:10 Friday, December 18, 2026
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                   AC.COMPLIANCE    
+                                      Response Variable          compliance_binary
+                                      Number of Response Levels  2                
+                                      Model                      binary logit     
+                                      Optimization Technique     Fisher's scoring 
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                   Response Profile                 
+                                    Probability modeled is compliance_binary='Yes'  
+
+                                   Ordered Value  compliance_binary  Total Frequency
+                                   -------------  -----------------  ---------------
+                                               1  No                              33
+                                               2  Yes                             27
+
+                                                Class Level Information                   
+
+                                                                         Design Variables
+                              Class      Value                                            
+                              ---------  -----------------------------  --------  --------
+                              hptype_v3  Life Scan                             0         0
+                                         Other Healthcare Professional         1         0
+                                         Physician/Medical Doctor              0         1
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                84.577                    87.799
+                                  SC                 86.671                    94.082
+                                  -2 Log L           82.577                    81.799
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      0.7780         2      0.6777
+                                   Score                 0.7711         2      0.6801
+                                   Wald                  0.7653         2      0.6821
+
+                                               Type 3 Analysis of Effects           
+
+                                    Effect           DF  Wald Chi-Square  Pr > ChiSq
+                                    ---------  --------  ---------------  ----------
+                                    hptype_v3         2           0.7653      0.6821
+
+                                       Analysis of Maximum Likelihood Estimates                                 
+
+       Parameter                                       DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+       ---------  -----------------------------  --------  --------  --------------  ---------------  ----------
+       Intercept                                        1   -0.0953          0.4369           0.0476      0.8273
+       hptype_v3  Other Healthcare Professional         1    0.0953          0.6252           0.0232      0.8788
+       hptype_v3  Physician/Medical Doctor              1   -0.4437          0.6458           0.4719      0.4921
+
+                                                  Odds Ratio Estimates                                      
+
+                                                                                  95% Wald Confidence Limits
+            Effect                                                Point Estimate                            
+            ----------------------------------------------------  --------------  ------------  ------------
+            hptype_v3 Other Healthcare Professional vs Life Scan           1.100         0.323         3.746
+            hptype_v3 Physician/Medical Doctor vs Life Scan                0.642         0.181         2.275
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      39.3  Somers' D     0.116
+                             Percent Discordant      27.7  Gamma         0.173
+                             Percent Tied            33.0  Tau-a         0.058
+                             Pairs                    891  c             0.558
+
+                  FastC - UVA Logistic Regression Results for Presence of Self-Assessment Fitness Tool                 6
+                                                                                   07:10 Friday, December 18, 2026
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                   AC.COMPLIANCE    
+                                      Response Variable          compliance_binary
+                                      Number of Response Levels  2                
+                                      Model                      binary logit     
+                                      Optimization Technique     Fisher's scoring 
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                   Response Profile                 
+                                    Probability modeled is compliance_binary='Yes'  
+
+                                   Ordered Value  compliance_binary  Total Frequency
+                                   -------------  -----------------  ---------------
+                                               1  No                              33
+                                               2  Yes                             27
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          fittool   No                       0
+                                                    Yes                      1
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                84.577                    83.846
+                                  SC                 86.671                    88.035
+                                  -2 Log L           82.577                    79.846
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      2.7303         1      0.0985
+                                   Score                 2.6997         1      0.1004
+                                   Wald                  2.6527         1      0.1034
+
+                                              Type 3 Analysis of Effects           
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    fittool          1           2.6527      0.1034
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept                   1   -0.6931          0.4082           2.8822      0.0896
+                  fittool    Yes              1    0.8754          0.5375           2.6527      0.1034
+
+                                                 Odds Ratio Estimates                     
+
+                                                                95% Wald Confidence Limits
+                             Effect             Point Estimate                            
+                             -----------------  --------------  ------------  ------------
+                             fittool Yes vs No           2.400         0.837         6.882
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      36.4  Somers' D     0.212
+                             Percent Discordant      15.2  Gamma         0.412
+                             Percent Tied            48.5  Tau-a         0.107
+                             Pairs                    891  c             0.606
+
+                              FastC - UVA Logistic Regression Results for Department Size                              7
+                                                                                   07:10 Friday, December 18, 2026
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                   AC.COMPLIANCE    
+                                      Response Variable          compliance_binary
+                                      Number of Response Levels  2                
+                                      Model                      binary logit     
+                                      Optimization Technique     Fisher's scoring 
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                   Response Profile                 
+                                    Probability modeled is compliance_binary='Yes'  
+
+                                   Ordered Value  compliance_binary  Total Frequency
+                                   -------------  -----------------  ---------------
+                                               1  No                              33
+                                               2  Yes                             27
+
+                                                Class Level Information        
+
+                                                              Design Variables
+                                        Class      Value                       
+                                        ---------  --------  --------  --------
+                                        dept_size  Large            1         0
+                                                   Medium           0         1
+                                                   Small            0         0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                84.577                    88.311
+                                  SC                 86.671                    94.594
+                                  -2 Log L           82.577                    82.311
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      0.2652         2      0.8758
+                                   Score                 0.2654         2      0.8757
+                                   Wald                  0.2646         2      0.8761
+
+                                               Type 3 Analysis of Effects           
+
+                                    Effect           DF  Wald Chi-Square  Pr > ChiSq
+                                    ---------  --------  ---------------  ----------
+                                    dept_size         2           0.2646      0.8761
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept                   1   -0.2231          0.3873           0.3320      0.5645
+                  dept_size  Large            1    0.2231          0.6325           0.1245      0.7242
+                  dept_size  Medium           1   -0.1335          0.6268           0.0454      0.8313
+
+                                                 Odds Ratio Estimates                         
+
+                                                                    95% Wald Confidence Limits
+                         Effect                     Point Estimate                            
+                         -------------------------  --------------  ------------  ------------
+                         dept_size Large vs Small            1.250         0.362         4.318
+                         dept_size Medium vs Small           0.875         0.256         2.989
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      35.9  Somers' D     0.071
+                             Percent Discordant      28.8  Gamma         0.109
+                             Percent Tied            35.2  Tau-a         0.036
+                             Pairs                    891  c             0.535
+
+                      FastC - MVA Logistic Regression Results for Significant Variables (from UVA)                     8
+                                                                                   07:10 Friday, December 18, 2026
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                   AC.COMPLIANCE    
+                                      Response Variable          compliance_binary
+                                      Number of Response Levels  2                
+                                      Model                      binary logit     
+                                      Optimization Technique     Fisher's scoring 
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                   Response Profile                 
+                                    Probability modeled is compliance_binary='Yes'  
+
+                                   Ordered Value  compliance_binary  Total Frequency
+                                   -------------  -----------------  ---------------
+                                               1  No                              33
+                                               2  Yes                             27
+
+                                                Class Level Information                   
+
+                                                                         Design Variables
+                             Class       Value                                            
+                             ----------  -----------------------------  --------  --------
+                             havehp2     No                                    0          
+                                         Yes                                   1          
+                             medical_v2  Every year or longer                  1          
+                                         Never                                 0          
+                             hptype_v3   Life Scan                             0         0
+                                         Other Healthcare Professional         1         0
+                                         Physician/Medical Doctor              0         1
+                             fittool     No                                    0          
+                                         Yes                                   1          
+                             dept_size   Large                                 1         0
+                                         Medium                                0         1
+                                         Small                                 0         0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                71.302                    65.596
+                                  SC                 73.397                    84.445
+                                  -2 Log L           69.302                    47.596
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     21.7068         8      0.0055
+                                   Score                21.7933         8      0.0053
+                                   Wald                 13.1086         8      0.1082
+
+                                              Type 3 Analysis of Effects            
+
+                                   Effect            DF  Wald Chi-Square  Pr > ChiSq
+                                   ----------  --------  ---------------  ----------
+                                   hfc_count          1           7.5760      0.0059
+                                   havehp2            1           4.9722      0.0258
+                                   medical_v2         1           0.3713      0.5423
+                                   hptype_v3          2           0.2642      0.8763
+                                   fittool            1           1.8491      0.1739
+                                   dept_size          2           0.8427      0.6562
+
+                                        Analysis of Maximum Likelihood Estimates                                 
+
+       Parameter                                        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+       ----------  -----------------------------  --------  --------  --------------  ---------------  ----------
+       Intercept                                         1   -2.9500          1.0284           8.2284      0.0041
+       hfc_count                                         1    0.9515          0.3457           7.5760      0.0059
+       havehp2     Yes                                   1    1.4268          0.6399           4.9722      0.0258
+       medical_v2  Every year or longer                  1    0.4028          0.6610           0.3713      0.5423
+       hptype_v3   Other Healthcare Professional         1    0.1571          0.7700           0.0416      0.8384
+       hptype_v3   Physician/Medical Doctor              1   -0.2556          0.8418           0.0922      0.7614
+       fittool     Yes                                   1    0.8588          0.6316           1.8491      0.1739
+       dept_size   Large                                 1    0.6461          0.7866           0.6748      0.4114
+       dept_size   Medium                                1   -0.0782          0.8150           0.0092      0.9236
+
+                                                  Odds Ratio Estimates                                      
+
+                                                                                  95% Wald Confidence Limits
+            Effect                                                Point Estimate                            
+            ----------------------------------------------------  --------------  ------------  ------------
+            hfc_count                                                      2.589         1.315         5.099
+            havehp2 Yes vs No                                              4.165         1.188        14.599
+            medical_v2 Every year or longer vs Never                       1.496         0.410         5.465
+            hptype_v3 Other Healthcare Professional vs Life Scan           1.170         0.259         5.293
+            hptype_v3 Physician/Medical Doctor vs Life Scan                0.774         0.149         4.033
+            fittool Yes vs No                                              2.360         0.685         8.139
+            dept_size Large vs Small                                       1.908         0.408         8.915
+            dept_size Medium vs Small                                      0.925         0.187         4.568
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      86.4  Somers' D     0.731
+                             Percent Discordant      13.4  Gamma         0.732
+                             Percent Tied             0.2  Tau-a         0.368
+                             Pairs                    891  c             0.865
+
+                      FastC - MVA Logistic Regression Results for Significant Variables (from UVA)                     9
+                                                                                   07:10 Friday, December 18, 2026
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                   AC.COMPLIANCE    
+                                      Response Variable          adhere_level     
+                                      Number of Response Levels  3                
+                                      Model                      generalized logit
+                                      Optimization Technique     Newton-Raphson   
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                    Response Profile              
+
+                                      Ordered Value  adhere_level  Total Frequency
+                                      -------------  ------------  ---------------
+                                                  1  Medium                     23
+                                                  2  Low                        21
+                                                  3  High                       16
+
+                           Logits modeled use adhere_level='High' as the reference category.
+
+                                                Class Level Information                   
+
+                                                                         Design Variables
+                             Class       Value                                            
+                             ----------  -----------------------------  --------  --------
+                             havehp2     No                                    0          
+                                         Yes                                   1          
+                             medical_v2  Every year or longer                  1          
+                                         Never                                 0          
+                             hptype_v3   Life Scan                             0         0
+                                         Other Healthcare Professional         1         0
+                                         Physician/Medical Doctor              0         1
+                             fittool     No                                    0          
+                                         Yes                                   1          
+                             dept_size   Large                                 1         0
+                                         Medium                                0         1
+                                         Small                                 0         0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               134.496                   119.494
+                                  SC                138.685                   157.192
+                                  -2 Log L          130.496                    83.494
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     47.0018        16      <.0001
+                                   Score                35.9170        16      0.0030
+                                   Wald                 20.3459        16      0.2050
+
+                                              Type 3 Analysis of Effects            
+
+                                   Effect            DF  Wald Chi-Square  Pr > ChiSq
+                                   ----------  --------  ---------------  ----------
+                                   hfc_count          2           9.8411      0.0073
+                                   havehp2            2           8.7239      0.0128
+                                   medical_v2         2           1.0640      0.5874
+                                   hptype_v3          4           2.5038      0.6440
+                                   fittool            2           9.6301      0.0081
+                                   dept_size          4           5.3790      0.2506
+
+                                        Analysis of Maximum Likelihood Estimates                                        
+
+Parameter                                  adhere_level        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+----------  -----------------------------  ------------  --------  --------  --------------  ---------------  ----------
+Intercept                                  Medium               1    5.5725          1.9081           8.5291      0.0035
+Intercept                                  Low                  1    8.0446          2.1999          13.3720      0.0003
+hfc_count                                  Medium               1   -0.7751          0.4333           3.2000      0.0736
+hfc_count                                  Low                  1   -2.0734          0.6610           9.8399      0.0017
+havehp2     Yes                            Medium               1   -1.9044          0.9916           3.6884      0.0548
+havehp2     Yes                            Low                  1   -3.6226          1.2294           8.6833      0.0032
+medical_v2  Every year or longer           Medium               1    0.4533          0.8838           0.2630      0.6080
+medical_v2  Every year or longer           Low                  1   -0.3549          1.1077           0.1026      0.7487
+hptype_v3   Other Healthcare Professional  Medium               1   -1.3492          1.0206           1.7478      0.1862
+hptype_v3   Other Healthcare Professional  Low                  1   -1.2921          1.2389           1.0878      0.2970
+hptype_v3   Physician/Medical Doctor       Medium               1   -0.0952          1.1529           0.0068      0.9342
+hptype_v3   Physician/Medical Doctor       Low                  1    0.3156          1.3677           0.0532      0.8175
+fittool     Yes                            Medium               1   -2.0453          1.0293           3.9486      0.0469
+fittool     Yes                            Low                  1   -3.8536          1.2494           9.5142      0.0020
+dept_size   Large                          Medium               1   -1.7068          1.1386           2.2472      0.1339
+dept_size   Large                          Low                  1   -1.4901          1.3273           1.2605      0.2616
+dept_size   Medium                         Medium               1   -1.9274          1.0580           3.3191      0.0685
+dept_size   Medium                         Low                  1   -0.5964          1.2789           0.2175      0.6409
+
+                                                  Odds Ratio Estimates                                             
+
+                                                                                         95% Wald Confidence Limits
+     Effect                                                adhere_level  Point Estimate                            
+     ----------------------------------------------------  ------------  --------------  ------------  ------------
+     hfc_count                                             Medium                 0.461         0.197         1.077
+     hfc_count                                             Low                    0.126         0.034         0.459
+     havehp2 Yes vs No                                     Medium                 0.149         0.021         1.040
+     havehp2 Yes vs No                                     Low                    0.027         0.002         0.297
+     medical_v2 Every year or longer vs Never              Medium                 1.573         0.278         8.894
+     medical_v2 Every year or longer vs Never              Low                    0.701         0.080         6.148
+     hptype_v3 Other Healthcare Professional vs Life Scan  Medium                 0.259         0.035         1.918
+     hptype_v3 Other Healthcare Professional vs Life Scan  Low                    0.275         0.024         3.114
+     hptype_v3 Physician/Medical Doctor vs Life Scan       Medium                 0.909         0.095         8.710
+     hptype_v3 Physician/Medical Doctor vs Life Scan       Low                    1.371         0.094        20.010
+     fittool Yes vs No                                     Medium                 0.129         0.017         0.972
+     fittool Yes vs No                                     Low                    0.021         0.002         0.245
+     dept_size Large vs Small                              Medium                 0.181         0.019         1.690
+     dept_size Large vs Small                              Low                    0.225         0.017         3.038
+     dept_size Medium vs Small                             Medium                 0.146         0.018         1.157
+     dept_size Medium vs Small                             Low                    0.551         0.045         6.754
+
+                 FastC - UVA Ordinal Logistic Regression Results for Health & Fitness Coordinator Count               10
+                                                                                   07:10 Friday, December 18, 2026
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   AC.COMPLIANCE   
+                                      Response Variable          compliance      
+                                      Number of Response Levels  6               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                    Response Profile             
+
+                                       Ordered Value  compliance  Total Frequency
+                                       -------------  ----------  ---------------
+                                                   1  5                         7
+                                                   2  4                         9
+                                                   3  3                        11
+                                                   4  2                        12
+                                                   5  1                        15
+                                                   6  0                         6
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        1.5552         4      0.8168
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               219.394                   203.036
+                                  SC                229.866                   215.602
+                                  -2 Log L          209.394                   191.036
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     18.3589         1      <.0001
+                                   Score                15.8681         1      <.0001
+                                   Wald                 16.6340         1      <.0001
+
+                                        Analysis of Maximum Likelihood Estimates                  
+
+                      Parameter          DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                      -----------  --------  --------  --------------  ---------------  ----------
+                      Intercept 5         1   -3.8380          0.6449          35.4135      <.0001
+                      Intercept 4         1   -2.6501          0.5259          25.3892      <.0001
+                      Intercept 3         1   -1.6269          0.4453          13.3448      0.0003
+                      Intercept 2         1   -0.6069          0.3991           2.3118      0.1284
+                      Intercept 1         1    1.2045          0.4776           6.3589      0.0117
+                      hfc_count           1    1.0172          0.2494          16.6340      <.0001
+
+                                                 Odds Ratio Estimates                 
+
+                                                            95% Wald Confidence Limits
+                                 Effect     Point Estimate                            
+                                 ---------  --------------  ------------  ------------
+                                 hfc_count           2.765         1.696         4.508
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      56.9  Somers' D     0.395
+                             Percent Discordant      17.3  Gamma         0.533
+                             Percent Tied            25.8  Tau-a         0.329
+                             Pairs                   1472  c             0.698
+
+         FastC - UVA Ordinal Logistic Regression Results for Presence of Healthcare Provider in Fire Department       11
+                                                                                   07:10 Friday, December 18, 2026
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   AC.COMPLIANCE   
+                                      Response Variable          compliance      
+                                      Number of Response Levels  6               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                    Response Profile             
+
+                                       Ordered Value  compliance  Total Frequency
+                                       -------------  ----------  ---------------
+                                                   1  5                         7
+                                                   2  4                         9
+                                                   3  3                        11
+                                                   4  2                        12
+                                                   5  1                        15
+                                                   6  0                         6
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          havehp2   No                       0
+                                                    Yes                      1
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        0.3283         4      0.9879
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               219.394                   210.313
+                                  SC                229.866                   222.880
+                                  -2 Log L          209.394                   198.313
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     11.0810         1      0.0009
+                                   Score                10.5025         1      0.0012
+                                   Wald                 10.3454         1      0.0013
+
+                                              Type 3 Analysis of Effects           
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    havehp2          1          10.3454      0.0013
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept  5                1   -2.9917          0.5269          32.2356      <.0001
+                  Intercept  4                1   -1.8826          0.4240          19.7118      <.0001
+                  Intercept  3                1   -0.9575          0.3673           6.7973      0.0091
+                  Intercept  2                1   -0.0182          0.3411           0.0029      0.9574
+                  Intercept  1                1    1.6887          0.4566          13.6753      0.0002
+                  havehp2    Yes              1    1.5954          0.4960          10.3454      0.0013
+
+                                                 Odds Ratio Estimates                     
+
+                                                                95% Wald Confidence Limits
+                             Effect             Point Estimate                            
+                             -----------------  --------------  ------------  ------------
+                             havehp2 Yes vs No           4.930         1.865        13.034
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      40.2  Somers' D     0.289
+                             Percent Discordant      11.3  Gamma         0.562
+                             Percent Tied            48.5  Tau-a         0.241
+                             Pairs                   1472  c             0.645
+
+                       FastC - UVA Ordinal Logistic Regression Results for Medical Exam Frequency                     12
+                                                                                   07:10 Friday, December 18, 2026
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   AC.COMPLIANCE   
+                                      Response Variable          compliance      
+                                      Number of Response Levels  6               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                    Response Profile             
+
+                                       Ordered Value  compliance  Total Frequency
+                                       -------------  ----------  ---------------
+                                                   1  5                         7
+                                                   2  4                         9
+                                                   3  3                        11
+                                                   4  2                        12
+                                                   5  1                        15
+                                                   6  0                         6
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information              
+
+                                                                     Design Variables
+                                   Class       Value                                 
+                                   ----------  --------------------  ----------------
+                                   medical_v2  Every year or longer                 1
+                                               Never                                0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        3.3539         4      0.5004
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               219.394                   220.828
+                                  SC                229.866                   233.394
+                                  -2 Log L          209.394                   208.828
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      0.5666         1      0.4516
+                                   Score                 0.5647         1      0.4524
+                                   Wald                  0.5643         1      0.4525
+
+                                              Type 3 Analysis of Effects            
+
+                                   Effect            DF  Wald Chi-Square  Pr > ChiSq
+                                   ----------  --------  ---------------  ----------
+                                   medical_v2         1           0.5643      0.4525
+
+                                       Analysis of Maximum Likelihood Estimates                             
+
+           Parameter                               DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+           ----------  --------------------  --------  --------  --------------  ---------------  ----------
+           Intercept   5                            1   -2.2011          0.4725          21.6987      <.0001
+           Intercept   4                            1   -1.1871          0.3789           9.8126      0.0017
+           Intercept   3                            1   -0.3747          0.3483           1.1573      0.2820
+           Intercept   2                            1    0.4537          0.3500           1.6805      0.1949
+           Intercept   1                            1    2.0401          0.4785          18.1789      <.0001
+           medical_v2  Every year or longer         1    0.3435          0.4573           0.5643      0.4525
+
+                                                  Odds Ratio Estimates                                
+
+                                                                            95% Wald Confidence Limits
+                  Effect                                    Point Estimate                            
+                  ----------------------------------------  --------------  ------------  ------------
+                  medical_v2 Every year or longer vs Never           1.410         0.575         3.455
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      28.7  Somers' D     0.067
+                             Percent Discordant      21.9  Gamma         0.133
+                             Percent Tied            49.4  Tau-a         0.056
+                             Pairs                   1472  c             0.534
+
+              FastC - UVA Ordinal Logistic Regression Results for Healthcare Provider Type (3 categories)             13
+                                                                                   07:10 Friday, December 18, 2026
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   AC.COMPLIANCE   
+                                      Response Variable          compliance      
+                                      Number of Response Levels  6               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                    Response Profile             
+
+                                       Ordered Value  compliance  Total Frequency
+                                       -------------  ----------  ---------------
+                                                   1  5                         7
+                                                   2  4                         9
+                                                   3  3                        11
+                                                   4  2                        12
+                                                   5  1                        15
+                                                   6  0                         6
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information                   
+
+                                                                         Design Variables
+                              Class      Value                                            
+                              ---------  -----------------------------  --------  --------
+                              hptype_v3  Life Scan                             0         0
+                                         Other Healthcare Professional         1         0
+                                         Physician/Medical Doctor              0         1
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        4.9228         8      0.7658
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               219.394                   222.492
+                                  SC                229.866                   237.152
+                                  -2 Log L          209.394                   208.492
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      0.9030         2      0.6367
+                                   Score                 0.8883         2      0.6414
+                                   Wald                  0.9073         2      0.6353
+
+                                               Type 3 Analysis of Effects           
+
+                                    Effect           DF  Wald Chi-Square  Pr > ChiSq
+                                    ---------  --------  ---------------  ----------
+                                    hptype_v3         2           0.9073      0.6353
+
+                                       Analysis of Maximum Likelihood Estimates                                 
+
+       Parameter                                       DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+       ---------  -----------------------------  --------  --------  --------------  ---------------  ----------
+       Intercept  5                                     1   -2.0197          0.5087          15.7610      <.0001
+       Intercept  4                                     1   -0.9980          0.4260           5.4868      0.0192
+       Intercept  3                                     1   -0.1763          0.4045           0.1899      0.6630
+       Intercept  2                                     1    0.6583          0.4131           2.5386      0.1111
+       Intercept  1                                     1    2.2507          0.5355          17.6627      <.0001
+       hptype_v3  Other Healthcare Professional         1    0.2269          0.5514           0.1693      0.6807
+       hptype_v3  Physician/Medical Doctor              1   -0.3135          0.5606           0.3127      0.5760
+
+                                                  Odds Ratio Estimates                                      
+
+                                                                                  95% Wald Confidence Limits
+            Effect                                                Point Estimate                            
+            ----------------------------------------------------  --------------  ------------  ------------
+            hptype_v3 Other Healthcare Professional vs Life Scan           1.255         0.426         3.697
+            hptype_v3 Physician/Medical Doctor vs Life Scan                0.731         0.244         2.193
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      38.3  Somers' D     0.092
+                             Percent Discordant      29.1  Gamma         0.137
+                             Percent Tied            32.6  Tau-a         0.077
+                             Pairs                   1472  c             0.546
+
+              FastC - UVA Ordinal Logistic Regression Results for Presence of Self-Assessment Fitness Tool            14
+                                                                                   07:10 Friday, December 18, 2026
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   AC.COMPLIANCE   
+                                      Response Variable          compliance      
+                                      Number of Response Levels  6               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                    Response Profile             
+
+                                       Ordered Value  compliance  Total Frequency
+                                       -------------  ----------  ---------------
+                                                   1  5                         7
+                                                   2  4                         9
+                                                   3  3                        11
+                                                   4  2                        12
+                                                   5  1                        15
+                                                   6  0                         6
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          fittool   No                       0
+                                                    Yes                      1
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        7.0484         4      0.1334
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               219.394                   214.683
+                                  SC                229.866                   227.249
+                                  -2 Log L          209.394                   202.683
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      6.7116         1      0.0096
+                                   Score                 6.5702         1      0.0104
+                                   Wald                  6.3695         1      0.0116
+
+                                              Type 3 Analysis of Effects           
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    fittool          1           6.3695      0.0116
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept  5                1   -2.7950          0.5234          28.5134      <.0001
+                  Intercept  4                1   -1.7125          0.4284          15.9825      <.0001
+                  Intercept  3                1   -0.8529          0.3843           4.9248      0.0265
+                  Intercept  2                1    0.0327          0.3659           0.0080      0.9288
+                  Intercept  1                1    1.7021          0.4770          12.7331      0.0004
+                  fittool    Yes              1    1.2141          0.4811           6.3695      0.0116
+
+                                                 Odds Ratio Estimates                     
+
+                                                                95% Wald Confidence Limits
+                             Effect             Point Estimate                            
+                             -----------------  --------------  ------------  ------------
+                             fittool Yes vs No           3.367         1.312         8.645
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      37.2  Somers' D     0.228
+                             Percent Discordant      14.3  Gamma         0.443
+                             Percent Tied            48.5  Tau-a         0.190
+                             Pairs                   1472  c             0.614
+
+                          FastC - UVA Ordinal Logistic Regression Results for Department Size                         15
+                                                                                   07:10 Friday, December 18, 2026
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   AC.COMPLIANCE   
+                                      Response Variable          compliance      
+                                      Number of Response Levels  6               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                    Response Profile             
+
+                                       Ordered Value  compliance  Total Frequency
+                                       -------------  ----------  ---------------
+                                                   1  5                         7
+                                                   2  4                         9
+                                                   3  3                        11
+                                                   4  2                        12
+                                                   5  1                        15
+                                                   6  0                         6
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information        
+
+                                                              Design Variables
+                                        Class      Value                       
+                                        ---------  --------  --------  --------
+                                        dept_size  Large            1         0
+                                                   Medium           0         1
+                                                   Small            0         0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                       11.4222         8      0.1789
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               219.394                   222.655
+                                  SC                229.866                   237.316
+                                  -2 Log L          209.394                   208.655
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      0.7394         2      0.6910
+                                   Score                 0.6439         2      0.7247
+                                   Wald                  0.8412         2      0.6566
+
+                                               Type 3 Analysis of Effects           
+
+                                    Effect           DF  Wald Chi-Square  Pr > ChiSq
+                                    ---------  --------  ---------------  ----------
+                                    dept_size         2           0.8412      0.6566
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept  5                1   -1.9790          0.4731          17.4998      <.0001
+                  Intercept  4                1   -0.9718          0.3845           6.3887      0.0115
+                  Intercept  3                1   -0.1633          0.3614           0.2042      0.6514
+                  Intercept  2                1    0.6646          0.3713           3.2039      0.0735
+                  Intercept  1                1    2.2664          0.5024          20.3511      <.0001
+                  dept_size  Large            1    0.1603          0.5564           0.0830      0.7733
+                  dept_size  Medium           1   -0.3842          0.5492           0.4893      0.4842
+
+                                                 Odds Ratio Estimates                         
+
+                                                                    95% Wald Confidence Limits
+                         Effect                     Point Estimate                            
+                         -------------------------  --------------  ------------  ------------
+                         dept_size Large vs Small            1.174         0.394         3.493
+                         dept_size Medium vs Small           0.681         0.232         1.998
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      36.8  Somers' D     0.077
+                             Percent Discordant      29.0  Gamma         0.118
+                             Percent Tied            34.2  Tau-a         0.064
+                             Pairs                   1472  c             0.539
+
+                  FastC - MVA Ordinal Logistic Regression Results for Significant Variables (from UVA)                16
+                                                                                   07:10 Friday, December 18, 2026
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   AC.COMPLIANCE   
+                                      Response Variable          compliance      
+                                      Number of Response Levels  6               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                    Response Profile             
+
+                                       Ordered Value  compliance  Total Frequency
+                                       -------------  ----------  ---------------
+                                                   1  5                         7
+                                                   2  4                         9
+                                                   3  3                        11
+                                                   4  2                        12
+                                                   5  1                        15
+                                                   6  0                         6
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information                   
+
+                                                                         Design Variables
+                             Class       Value                                            
+                             ----------  -----------------------------  --------  --------
+                             havehp2     No                                    0          
+                                         Yes                                   1          
+                             medical_v2  Every year or longer                  1          
+                                         Never                                 0          
+                             hptype_v3   Life Scan                             0         0
+                                         Other Healthcare Professional         1         0
+                                         Physician/Medical Doctor              0         1
+                             fittool     No                                    0          
+                                         Yes                                   1          
+                             dept_size   Large                                 1         0
+                                         Medium                                0         1
+                                         Small                                 0         0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                       44.4941        32      0.0700
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               219.394                   189.963
+                                  SC                229.866                   217.190
+                                  -2 Log L          209.394                   163.963
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     45.4315         8      <.0001
+                                   Score                30.8666         8      0.0001
+                                   Wald                 35.5535         8      <.0001
+
+                                              Type 3 Analysis of Effects            
+
+                                   Effect            DF  Wald Chi-Square  Pr > ChiSq
+                                   ----------  --------  ---------------  ----------
+                                   hfc_count          1          20.8546      <.0001
+                                   havehp2            1          12.1115      0.0005
+                                   medical_v2         1           2.3050      0.1290
+                                   hptype_v3          2           0.4069      0.8159
+                                   fittool            1          10.8974      0.0010
+                                   dept_size          2           3.3799      0.1845
+
+                                        Analysis of Maximum Likelihood Estimates                                 
+
+       Parameter                                        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+       ----------  -----------------------------  --------  --------  --------------  ---------------  ----------
+       Intercept   5                                     1   -7.2315          1.1734          37.9818      <.0001
+       Intercept   4                                     1   -5.6180          1.0052          31.2366      <.0001
+       Intercept   3                                     1   -4.2910          0.8816          23.6900      <.0001
+       Intercept   2                                     1   -2.8805          0.7929          13.1967      0.0003
+       Intercept   1                                     1   -0.4815          0.7826           0.3785      0.5384
+       hfc_count                                         1    1.2591          0.2757          20.8546      <.0001
+       havehp2     Yes                                   1    1.8457          0.5304          12.1115      0.0005
+       medical_v2  Every year or longer                  1    0.7745          0.5101           2.3050      0.1290
+       hptype_v3   Other Healthcare Professional         1    0.3761          0.5964           0.3976      0.5283
+       hptype_v3   Physician/Medical Doctor              1    0.1500          0.6328           0.0562      0.8126
+       fittool     Yes                                   1    1.7374          0.5263          10.8974      0.0010
+       dept_size   Large                                 1    0.5375          0.6284           0.7318      0.3923
+       dept_size   Medium                                1   -0.7409          0.5919           1.5670      0.2106
+
+                                                  Odds Ratio Estimates                                      
+
+                                                                                  95% Wald Confidence Limits
+            Effect                                                Point Estimate                            
+            ----------------------------------------------------  --------------  ------------  ------------
+            hfc_count                                                      3.522         2.052         6.047
+            havehp2 Yes vs No                                              6.333         2.239        17.908
+            medical_v2 Every year or longer vs Never                       2.169         0.798         5.896
+            hptype_v3 Other Healthcare Professional vs Life Scan           1.457         0.453         4.688
+            hptype_v3 Physician/Medical Doctor vs Life Scan                1.162         0.336         4.016
+            fittool Yes vs No                                              5.683         2.026        15.942
+            dept_size Large vs Small                                       1.712         0.500         5.866
+            dept_size Medium vs Small                                      0.477         0.149         1.521
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      81.6  Somers' D     0.634
+                             Percent Discordant      18.2  Gamma         0.635
+                             Percent Tied             0.2  Tau-a         0.527
+                             Pairs                   1472  c             0.817
+
+                         FastC - Linear Regression Results for Significant Variables (from UVA)                       17
+                                                                                   07:10 Friday, December 18, 2026
+
+                                                   The GLM Procedure
+                                                Class Level Information                                
+
+                 Class         Levels  Values                                                          
+                 ----------  --------  ----------------------------------------------------------------
+                 havehp2            2  No Yes                                                          
+                 medical_v2         2  Every year or longer Never                                      
+                 hptype_v3          3  Physician/Medical Doctor Life Scan Other Healthcare Professional
+                 fittool            2  Yes No                                                          
+                 dept_size          3  Small Medium Large                                              
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                         FastC - Linear Regression Results for Significant Variables (from UVA)                       18
+                                                                                   07:10 Friday, December 18, 2026
+
+                                                   The GLM Procedure
+                                            Dependent Variable: compliance                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   8   72.5599738    9.0699967      6.84    <.0001
+                        Error                  51   67.6233596    1.3259482                    
+                        Corrected Total        59  140.1833333                                 
+
+                                     R-Square  Coeff Var  Root MSE  compliance Mean
+                                     --------  ---------  --------  ---------------
+                                     0.517608   48.31461  1.151498         2.383333
+
+                           Source            DF    Type I SS  Mean Square   F Value    Pr > F
+                           ----------  --------  -----------  -----------  --------  --------
+                           hfc_count          1  36.90092477  36.90092477     27.83    <.0001
+                           havehp2            1  17.87684509  17.87684509     13.48    0.0006
+                           medical_v2         1   1.30512627   1.30512627      0.98    0.3258
+                           hptype_v3          2   1.20496484   0.60248242      0.45    0.6374
+                           fittool            1  13.62659774  13.62659774     10.28    0.0023
+                           dept_size          2   1.64551503   0.82275751      0.62    0.5417
+
+                           Source            DF  Type III SS  Mean Square   F Value    Pr > F
+                           ----------  --------  -----------  -----------  --------  --------
+                           hfc_count          1  28.35732123  28.35732123     21.39    <.0001
+                           havehp2            1  16.88264101  16.88264101     12.73    0.0008
+                           medical_v2         1   1.23381329   1.23381329      0.93    0.3393
+                           hptype_v3          2   1.10499505   0.55249752      0.42    0.6615
+                           fittool            1  12.81931900  12.81931900      9.67    0.0031
+                           dept_size          2   1.64551503   0.82275751      0.62    0.5417
+
+                                                                           Standard                    
+                Parameter                                      Estimate       Error   t Value  Pr > |t|
+                ---------------------------------------  --------------  ----------  --------  --------
+                Intercept                                 1.864774430 B  0.54644091      3.41    0.0013
+                hfc_count                                 0.666464839    0.14411458      4.62    <.0001
+                havehp2 No                               -1.083601708 B  0.30367761     -3.57    0.0008
+                havehp2 Yes                               0.000000000 B           .         .         .
+                medical_v2 Every year or longer           0.299644960 B  0.31063153      0.96    0.3393
+                medical_v2 Never                          0.000000000 B           .         .         .
+                hptype_v3 Physician/Medical Doctor       -0.284006404 B  0.37626157     -0.75    0.4538
+                hptype_v3 Life Scan                      -0.298430397 B  0.37199396     -0.80    0.4261
+                hptype_v3 Other Healthcare Professional   0.000000000 B           .         .         .
+                fittool Yes                               0.943608318 B  0.30347475      3.11    0.0031
+                fittool No                                0.000000000 B           .         .         .
+                dept_size Small                          -0.270502237 B  0.38967204     -0.69    0.4907
+                dept_size Medium                         -0.471978605 B  0.42376014     -1.11    0.2706
+                dept_size Large                           0.000000000 B           .         .         .
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+

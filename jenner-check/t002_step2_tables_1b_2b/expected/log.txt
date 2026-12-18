@@ -1,0 +1,99 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Step2_Results.sas: Tables 1b and 2b (PROC TABULATE), run on a small simulated stand-in
+5             for ac.compliance with the same variable names and codings. */
+6          proc format;
+7          value hp_typef 1='Physician/Medical Doctor/Osteopathic Physician' 2='Nurse practitioner/Physician assistant' 3='Other healthcare professional' 4='Other' 5='Nurse Practitioner and Life Scan' 6='Life Scan';
+8          value hp_servicef 1='HCF (paid contract)' 2='HCP (paid contract)' 3='HCF (volunteer basis)' 4='HCP (volunteer basis)' 5='Others' 6='Life Scan' 7='City Clinic' 8='Medical director in charge of annual screening initiative'
+9          9='HCF and HCP (both paid contracts)' 10='HCF (volunteer) and HCP (paid contract)';
+10         value payf 1='The fire department' 2='The firefigher union' 3='The union and fire department combination' 4='Private health insurance' 5='Others' 6='City' 7='County' 8='Municipality' 9='Fire Department and City';
+11         value concernf 1='Not at all concerned' 2='Slightly concerned' 3='Somewhat concerned' 4='Moderately concerned' 5='Extremely concerned';
+12         value makeupf 1='All career' 2='All volunteer/unpaid' 3='Mixed career and volunteer/unpaid' 4='Paid on call';
+13         value genderf 1='Male' 2='Female' 3='Other' 4='I prefer not to say';
+14         value activestatusf 1='Active firefighter' 2='Retired firefighter' 3='Deferred retirement option plan (DROP) firefigher';
+15         value ff_currentf 1='Career (paid) firefighter' 2='Career (unpaid) volunteer firefighter' 3='Other' 4='Retired';
+16         value assignmentf 1='Chief (in charge of dept)' 2='Deputy Chief' 3='Assistant Chief' 4='Battalion, Division, or District Chief'
+17         5='Lieutenant' 6='Captain' 7='Special Operations Captain' 8='EMS Captain' 9='Administrative' 10='Firefighter' 11='Driver Operator' 12='Firefighter Paramedic'
+18         13='Firefigher EMT' 14='Health & Safety Officer' 15='Fire Investigator' 16='Fire Trainer/Instructor' 17='Wildland/Wildland Urban Interface' 18='Other' 19='Retired';
+19         value discussriskf 1='Never' 2='Every year' 3='Every 2-3 years' 4='Greater than 3 years';
+20         value regiontypef 1='Rural' 2='Urban' 3='Suburban' 4='Mixed';
+21         value dept_sizef 1='Small' 2='Medium' 3='Large';
+22         value comply_ynf 0='No' 1='Yes';
+23         value medical_v2f 0='Never' 1='Every year or longer';
+24         value hptype_v2f 0='Life Scan' 1='Physician/Other Healthcare Professional';
+25         value hptype_v3f 0='Life Scan' 1='Other Healthcare Professional' 2='Physician/Medical Doctor';
+26         value healthed_binaryf 0='Never' 1='Rarely to Frequently';
+27         value physical_binaryf 0='Never' 1='Between Every 1-4 Years';
+28         value occu_rolef 1='Chief' 2='Lieutenant' 3='Captain' 4='Paramedic/Emergency Medical Technician' 5='Health & Safety Officer' 6='Other';
+29         value havehp2f 0='No' 1='Yes';
+30         value adhere_levelf 0='Low' 1='Medium' 2='High';
+31         run;
+NOTE: Format HP_TYPEF has been output.
+NOTE: Format HP_SERVICEF has been output.
+NOTE: Format PAYF has been output.
+NOTE: Format CONCERNF has been output.
+NOTE: Format MAKEUPF has been output.
+NOTE: Format GENDERF has been output.
+NOTE: Format ACTIVESTATUSF has been output.
+NOTE: Format FF_CURRENTF has been output.
+NOTE: Format ASSIGNMENTF has been output.
+NOTE: Format DISCUSSRISKF has been output.
+NOTE: Format REGIONTYPEF has been output.
+NOTE: Format DEPT_SIZEF has been output.
+NOTE: Format COMPLY_YNF has been output.
+NOTE: Format MEDICAL_V2F has been output.
+NOTE: Format HPTYPE_V2F has been output.
+NOTE: Format HPTYPE_V3F has been output.
+NOTE: Format HEALTHED_BINARYF has been output.
+NOTE: Format PHYSICAL_BINARYF has been output.
+NOTE: Format OCCU_ROLEF has been output.
+NOTE: Format HAVEHP2F has been output.
+NOTE: Format ADHERE_LEVELF has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+32
+33         data compliance;
+34         	input hfc $ physical_binary fitprog $ healthed_binary fitfile $ compliance_binary age years_served;
+35         	format physical_binary physical_binaryf. healthed_binary healthed_binaryf. compliance_binary comply_ynf.;
+36         	datalines;
+87         ;
+88         run;
+
+NOTE: The data set WORK.COMPLIANCE has 50 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+89
+90         title 'Table 1b: Compliance of the NFPA 1583 Health & Fitness Standard - Yes/No Version';
+91         proc tabulate missing data=compliance;
+92         class hfc physical_binary fitprog healthed_binary fitfile compliance_binary;
+93         tables all hfc physical_binary fitprog healthed_binary fitfile ,
+94         all*(n colpctn) (compliance_binary)*(n colpctn) / nocellmerge;
+95         run;
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+96
+97
+98         title "Table 2b: Firefighter Sociodemographic and Job Characteristics";
+99         	proc tabulate missing data=compliance;
+100        	class compliance_binary;
+101        	var age years_served;
+102        	tables age*(mean std min max median q1 q3) years_served*(mean std min max median q1 q3) , all='All' compliance_binary / nocellmerge;
+103        	run;
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+104
+105

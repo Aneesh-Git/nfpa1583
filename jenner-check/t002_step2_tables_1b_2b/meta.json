@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_step2_tables_1b_2b",
+  "source_file": "Step2_Results.sas",
+  "source_blob_sha": "d50f3e70110c44bb8b4e3544a24cf65fbfad65bc",
+  "source_commit": "fdf18c5c9641f9fb6b0d25ef918880d694b1465a",
+  "notes": "Table 1b and Table 2b (PROC TABULATE) from Step2_Results.sas, run on 50 simulated rows with the same variable names and codings as ac.compliance."
+}
